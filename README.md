@@ -1,6 +1,10 @@
-# Hi, I'm Ruchika Jhariya 👋
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/160110214?v=4" width="160" alt="Ruchika Jhariya" />
+</p>
 
-**EdTech • Python • Data Science • AI**
+<h1 align="center">Hi, I'm Ruchika Jhariya 👋</h1>
+
+<p align="center"><strong>EdTech • Python • Data Science • AI</strong></p>
 
 I work in EdTech at Raj School of Technology, Bhopal, where I teach Python and create learning content. Alongside teaching, I am building my career in Data Science and AI.
 
@@ -16,6 +20,6 @@ I work in EdTech at Raj School of Technology, Bhopal, where I teach Python and c
 
 ### Connect with me
 - 📍 Bhopal, India
-- linkdin - https://www.linkedin.com/in/ruchika-jhariya-a029192ab/
+- 🔗 [LinkedIn](https://www.linkedin.com/in/ruchika-jhariya-a029192ab/)
 
 > Teaching every day has made my own fundamentals stronger — the best way to master a subject is to explain it to someone else.
