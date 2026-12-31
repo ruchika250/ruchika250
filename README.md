@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/160110214?v=4" width="160" alt="Ruchika Jhariya" />
+  <img src="banner.png" width="100%" alt="Ruchika Jhariya — EdTech, Python, Data Science, AI" />
 </p>
-
-<h1 align="center">Hi, I'm Ruchika Jhariya 👋</h1>
-
-<p align="center"><strong>EdTech • Python • Data Science • AI</strong></p>
 
 I work in EdTech at Raj School of Technology, Bhopal, where I teach Python and create learning content. Alongside teaching, I am building my career in Data Science and AI.
 
