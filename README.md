@@ -34,4 +34,4 @@ I work in EdTech at Raj School of Technology, Bhopal, where I teach Python and c
 - 📍 Bhopal, India
 - 🔗 [LinkedIn](https://www.linkedin.com/in/ruchika-jhariya-a029192ab/)
 
-> Teaching every day has made my own fundamentals stronger — the best way to master a subject is to explain it to someone else.
+> Teaching every day has made my own fundamentals stronger — the best way to master a subject is to explain it to someone else. 
